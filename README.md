@@ -2,6 +2,7 @@
 
 **EnvPa** is a multi-task relational graph neural network framework designed to predict **9 environmental partition parameters** (`KOW`, `PL`, `SW`, `HL`, `KOA`, `KOC`, `BAF`, `BCF`, `BMF`), with integrated **Applicability Domain (AD)** evaluation and **model interpretability** (Attention & Shapley heatmaps).
 
+The software, data with .csv and model with .pth can be download in Zenodo
 ***
 
 ## Repository Structure
