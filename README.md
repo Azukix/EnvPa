@@ -23,11 +23,11 @@
 │   ├── metAppDomain_ADM.py        # Core AD metrics & NSG algorithm
 │   ├── pyAppDomain.py             # AD helper utilities
 │   ├── start-ad.py                # AD evaluation entry script
-│   └── Ultimate_GridScan_Top1-1112.csv  # Pre-optimized AD threshold parameters
+│   └── Ultimate_GridScan_Top.csv  # Pre-optimized AD threshold parameters
 │
 ├── application/                   # Screening outputs for chemical inventory
 │   ├── MT_test_predict.csv        # Outputs for inventory chemicals
-│   └── Ultimate_GridScan_Top1.csv # AD threshold parameters for inventory screening
+│   └── Ultimate_GridScan_Top1.csv # Pre-optimized AD threshold parameters
 │
 ├── data/                          # Input datasets
 │   ├── partation0325.csv          # One fold of cross-validation dataset used for modeling
